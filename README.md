@@ -56,14 +56,6 @@ Website listing **466 organizations** with filters, clickable statistics, contac
 <tr>
 <td width="33%" valign="top">
 
-### 📋 Parent Survey & Analytics
-Smart survey with conditional questions, plus a **private analytics dashboard** with charts, filters and one-click PDF export.
-
-`Apps Script` `Google Sheets` `jsPDF`
-
-</td>
-<td width="33%" valign="top">
-
 ### 🏫 Azm Website
 Informational website presenting **Azm Educational Association**, its mission & services.
 
